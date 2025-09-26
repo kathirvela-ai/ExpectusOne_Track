@@ -10,3 +10,4 @@ node_modules/
 /reporter
 /allure-report
 /allure-results
+jira/jira-integration.ts
